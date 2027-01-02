@@ -1,12 +1,12 @@
 # Monitor de Politicas - Ultima Verificacao
 
-Executado em 2027-01-01 07:57 UTC.
+Executado em 2027-01-02 07:38 UTC.
 
 | Politica | Status | Similaridade | Caracteres | URL |
 |---|---|---|---|---|
 | youtube_monetizacao | IGUAL | 98.8% | 28139 | https://support.google.com/youtube/answer/1311392?hl=en |
 | youtube_diretrizes | IGUAL | 100.0% | 4606 | https://www.youtube.com/t/community_guidelines |
-| tiktok_integridade | IGUAL | 98.3% | 5946 | https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity |
+| tiktok_integridade | ERRO_DE_REDE | - | 5946 | https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity |
 | tiktok_diretrizes | IGUAL | 100.0% | 6988 | https://www.tiktok.com/community-guidelines |
 
 Status possiveis:
